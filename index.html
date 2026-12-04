@@ -1,3 +1,4 @@
+html
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
@@ -2531,21 +2532,7 @@
       document.getElementById("f_clientEmail").value = inv.clientEmail;
       document.getElementById("f_clientVat").value = inv.clientVat;
       document.getElementById("f_reportNo").value = inv.reportNo;
-      document.getElementById("f_site").value = inv.site;
-      document.getElementById("f_monDate").value = inv.monDate;
-      document.getElementById("f_ola").value = inv.ola;
-      document.getElementById("f_commTerms").value = inv.commTerms;
-      document.getElementById("f_contractPeriod").value = inv.contractPeriod;
-      document.getElementById("f_srvStart").value = inv.srvStart;
-      document.getElementById("f_srvEnd").value = inv.srvEnd;
-      document.getElementById("f_vatRate").value = inv.vatRate || 0;
-
-      currentLineItems = JSON.parse(JSON.stringify(inv.items));
-      renderLineItemsEditor();
-      switchView("create", document.querySelectorAll(".nav-btn")[1]);
-    }
-
-    function confirmExistingPO(id) {
+      documentfunction confirmExistingPO(id) {
       const po = state.invoices.find((x) => x.id === id);
       if (!po) return;
       po.confirmed = true;
@@ -2785,4 +2772,5 @@
     });
   </script>
 </body>
-</html>
+</html
+
